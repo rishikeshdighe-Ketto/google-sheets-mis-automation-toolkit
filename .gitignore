@@ -1,0 +1,14 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Secrets and credentials - never commit these
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+token.json
